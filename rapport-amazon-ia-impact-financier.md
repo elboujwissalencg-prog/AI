@@ -1,4 +1,11 @@
 # Rapport : Comment Amazon Profite de l'Intelligence Artificielle sur le Plan Financier
+wissal el bouj
+<img width="74" height="74" alt="download" src="https://github.com/user-attachments/assets/d6d7127d-c097-4f5c-b11e-cd952296cf17" />
+ghita el amyn 
+<img width="254" height="550" alt="image" src="https://github.com/user-attachments/assets/315b5dbc-5d98-4e82-a83e-4feeba81c525" />
+
+
+
 
 ## Résumé Exécutif
 
